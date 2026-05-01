@@ -1,0 +1,36 @@
+# PHP dependencies — never commit these
+/vendor/
+/vendor
+
+# Composer generated files (lock is committed, these are not)
+composer.phar
+
+# PHPUnit cache and coverage
+/.phpunit.cache/
+/.phpunit.result.cache
+/coverage/
+/coverage.xml
+
+# PHPStan cache
+/.phpstan.cache/
+/phpstan-baseline.neon
+
+# IDE files
+/.idea/
+/.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment files — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+/build/
+/dist/
+
+# Log files
+*.log

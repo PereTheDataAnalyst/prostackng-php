@@ -1,0 +1,58 @@
+{
+  "name": "prostackng/prostackng",
+  "description": "Official PHP SDK for ProStack NG — Africa's unified API gateway for Nigerian developers",
+  "version": "1.0.0",
+  "type": "library",
+  "keywords": [
+    "prostack", "prostackng", "nigeria", "africa",
+    "api", "sms", "bvn", "nin", "payments",
+    "paystack", "flutterwave", "identity", "kyc",
+    "vtu", "fintech", "sdk"
+  ],
+  "homepage": "https://prostackng.com.ng",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "ProStack NG Technologies Ltd",
+      "email": "contact@prostackng.com.ng",
+      "homepage": "https://prostackng.com.ng",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "ext-json": "*",
+    "ext-curl": "*",
+    "guzzlehttp/guzzle": "^7.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0",
+    "php-mock/php-mock-phpunit": "^2.0",
+    "phpstan/phpstan": "^1.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "ProStackNG\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "ProStackNG\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test":    "phpunit --testdox",
+    "analyse": "phpstan analyse src --level=8",
+    "check":   ["@analyse", "@test"]
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "support": {
+    "issues": "https://github.com/PereTheDataAnalyst/prostack-api/issues",
+    "source": "https://github.com/PereTheDataAnalyst/prostack-api"
+  }
+}
